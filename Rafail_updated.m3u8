@@ -1123,49 +1123,49 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 #EXTINF:-1 group-title="МедиаМания",ТВЦ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
-#EXTINF:-1 tvg-id="T24" tvg-name="Техно 24" tvg-logo="https://1.mediamaniya.site/_pu/0/92962779.png" group-title="Познавательные",Техно 24
+#EXTINF:-1 tvg-id="T24" tvg-name="Техно 24" tvg-logo="https://1.mediamaniya.site/_pu/0/92962779.png" group-title="МедиаМания",Техно 24
 https://s7.iptv-24.net/1037/index.m3u8
-#EXTINF:-1 group-title="Viju",viju Explore
+#EXTINF:-1 group-title="МедиаМания",viju Explore
 https://s7.iptv-24.net/1045/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju History
+#EXTINF:-1 group-title="МедиаМания",viju History
 https://s7.iptv-24.net/1046/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju Nature
+#EXTINF:-1 group-title="МедиаМания",viju Nature
 https://s7.iptv-24.net/1228/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju TV1000
+#EXTINF:-1 group-title="МедиаМания",viju TV1000
 https://s7.iptv-24.net/1058/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju TV1000 action
+#EXTINF:-1 group-title="МедиаМания",viju TV1000 action
 https://s7.iptv-24.net/1225/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju TV1000 Русское кино
+#EXTINF:-1 group-title="МедиаМания",viju TV1000 Русское кино
 https://s7.iptv-24.net/1059/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju Comedy
+#EXTINF:-1 group-title="МедиаМания",viju Comedy
 https://s7.iptv-24.net/1061/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju Premiere
+#EXTINF:-1 group-title="МедиаМания",viju Premiere
 https://s7.iptv-24.net/1056/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju Serial
+#EXTINF:-1 group-title="МедиаМания",viju Serial
 https://s7.iptv-24.net/1224/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="Viju",viju Sport
+#EXTINF:-1 group-title="МедиаМания",viju Sport
 https://s7.iptv-24.net/1229/tracks-v3a1/mono.m3u8
-#EXTINF:-1 tvg-id="kinotv" group-title="Кино",KinoTV
+#EXTINF:-1 tvg-id="kinotv" group-title="МедиаМания",KinoTV
 https://warm-caverns-48629-92fab798385f.herokuapp.com/185.121.1.163:8083/KinoTV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кино",Киномикс
+#EXTINF:-1 group-title="МедиаМания",Киномикс
 https://s7.iptv-24.net/1233/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Россия",НТВ Мир
+#EXTINF:-1 group-title="МедиаМания",НТВ Мир
 https://s7.iptv-24.net/1434/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Беларусь",Первый информационный
+#EXTINF:-1 group-title="МедиаМания",Первый информационный
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8?rand=0.8059017144272625
-#EXTINF:-1 group-title="Беларусь",Первый информационный (edge42 720)
+#EXTINF:-1 group-title="МедиаМания",Первый информационный (edge42 720)
 https://edge42.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_b1460000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",Первый информационный (edge42 низкое)
+#EXTINF:-1 group-title="МедиаМания",Первый информационный (edge42 низкое)
 https://edge42.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_b1010000_sleng.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@HD" group-title="Россия",Россия 24 HD
+#EXTINF:-1 tvg-id="Russia24.ru@HD" group-title="МедиаМания",Россия 24 HD
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 group-title="Россия",РТР-Планета
+#EXTINF:-1 group-title="МедиаМания",РТР-Планета
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
-#EXTINF:-1 group-title="Развлекательные",2x2
+#EXTINF:-1 group-title="МедиаМания",2x2
 http://185.23.80.23:8080/2x2/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Познавательные",Канал 1444
+#EXTINF:-1 group-title="МедиаМания",Канал 1444
 https://s7.iptv-24.net/1444/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Познавательные",Канал 1443
+#EXTINF:-1 group-title="МедиаМания",Канал 1443
 https://s7.iptv-24.net/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Тест",VK Stub
+#EXTINF:-1 group-title="МедиаМания",VK Stub
 https://st-ok.cdn-vk.ru/res/i/video/stub.mp4
