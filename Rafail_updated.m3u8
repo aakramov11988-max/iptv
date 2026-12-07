@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://epg.one/epg.xml; http://uztv.su/uploads/channelsarch/channels.xml; https://epg.iptvx.one/epg_noarch.xml.gz; http://gabbarit.drm-play.com/epg_lite.xml.gz; http://epg.cdntv.online/lite.xml; http://epg.it999.ru/epg.xml.gz; http://iptv-content.rv77.pw/guide-lite.xml"
+4#EXTM3U url-tvg="http://epg.one/epg.xml; http://uztv.su/uploads/channelsarch/channels.xml; https://epg.iptvx.one/epg_noarch.xml.gz; http://gabbarit.drm-play.com/epg_lite.xml.gz; http://epg.cdntv.online/lite.xml; http://epg.it999.ru/epg.xml.gz; http://iptv-content.rv77.pw/guide-lite.xml"
 #EXTINF:-1 audio-track="rus" tvg-logo="http://rafail1982.uz/logo/NEXO.png" group-title="NEXO",NEXO
 #EXTVLCOPT:http-user-agent=TiviMate
 http://rafail1982.uz/nexo2.mp4
@@ -2836,3 +2836,5 @@ https://s11.faylmovi.ru/tarjima_kinolar/Oppogoy_va_yetti_mitti_odam_1080.mp4
 https://files.uzbeklar.biz/film3/ferdinand-2017.mp4
 #EXTINF:-1 tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519664120718912/nNaaJFsbbCMoZUGK.jpg" group-title="Tarjima kino",Jek va loviya poyasi (2001) — 1080p, O'zbek tilida
 https://q.uzbeklar.biz/film/jekvaloviya.mp4
+#EXTINF:-1 group-title="MultFilmlar (m/f)",Muzlik davri 1 (O'zbek tilida) 360p
+https://topfilm.info/2/multifilm/MUZLIK_DAVRI_1_360.mp4
